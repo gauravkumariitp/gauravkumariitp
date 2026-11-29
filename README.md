@@ -1,35 +1,4 @@
-from pathlib import Path
-import zipfile, textwrap
 
-root = Path("/mnt/data/gaurav-github-profile")
-assets = root / "assets"
-assets.mkdir(parents=True, exist_ok=True)
-
-hero = r'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset="1" stop-color="#142d4c"/></linearGradient>
- <linearGradient id="line" x1="0" x2="1"><stop stop-color="#39d0ff"/><stop offset="1" stop-color="#9b7bff"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1000" height="270" rx="22" fill="url(#bg)"/>
-<g fill="none" stroke="#2e5c83" opacity=".35"><path d="M0 55H1000M0 110H1000M0 165H1000M0 220H1000M100 0V270M200 0V270M300 0V270M400 0V270M500 0V270M600 0V270M700 0V270M800 0V270M900 0V270"/></g>
-<circle cx="835" cy="130" r="82" fill="none" stroke="#2c6a91" stroke-width="1.5"><animate attributeName="r" values="72;91;72" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="835" cy="130" r="59" fill="none" stroke="#6b69d9" stroke-width="1.5" stroke-dasharray="8 8"><animateTransform attributeName="transform" type="rotate" from="0 835 130" to="360 835 130" dur="24s" repeatCount="indefinite"/></circle>
-<g filter="url(#glow)" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round"><path d="M800 108L770 130L800 152M870 108L900 130L870 152M850 98L820 162"/></g>
-<g fill="#70d8ff"><circle cx="835" cy="48" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="917" cy="130" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="835" cy="212" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle></g>
-<text x="58" y="91" fill="#8ce4ff" font-family="monospace" font-size="17" letter-spacing="4">HELLO, WORLD! 👋</text>
-<text x="55" y="143" fill="#ffffff" font-family="Arial,sans-serif" font-size="39" font-weight="700">GAURAV KUMAR VERMA</text>
-<text x="58" y="179" fill="#b8cde3" font-family="Arial,sans-serif" font-size="19">AI &amp; Cybersecurity Student · IIT Patna</text>
-<text x="58" y="222" fill="#61d6ff" font-family="monospace" font-size="14">LEARN  •  BUILD  •  SECURE</text>
-<rect x="55" y="235" width="220" height="3" rx="2" fill="url(#line)"><animate attributeName="width" values="40;220;40" dur="4s" repeatCount="indefinite"/></rect>
-</svg>'''
-
-terminal = r'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210">
-<rect width="1000" height="210" rx="18" fill="#0b1220" stroke="#28415e"/>
-<path d="M0 45H1000" stroke="#28415e"/>
-<circle cx="27" cy="23" r="6" fill="#ff6b6b"/><circle cx="49" cy="23" r="6" fill="#ffd166"/><circle cx="71" cy="23" r="6" fill="#06d6a0"/>
-<text x="95" y="28" fill="#9db4cc" font-family="monospace" font-size="13">gaurav@iitp: ~/profile</text>
-<g font-family="monospace" font-size="18">
 <text x="38" y="83" fill="#68d9ff">$ whoami</text><text x="175" y="83" fill="#e8f1ff">Gaurav Kumar Verma</text>
 <text x="38" y="119" fill="#68d9ff">$ focus --current</text><text x="245" y="119" fill="#e8f1ff">Artificial Intelligence &amp; Cybersecurity</text>
 <text x="38" y="155" fill="#68d9ff">$ skills --list</text><text x="195" y="155" fill="#e8f1ff">C · C++ · Python · Java · HTML · CSS · JavaScript</text>
